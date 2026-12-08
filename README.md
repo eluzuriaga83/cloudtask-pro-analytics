@@ -56,7 +56,7 @@ I built the full pipeline, from raw CSVs to five Tableau dashboards, to answer t
   </tr>
   <tr>
     <td><b>What's CLV vs CAC by plan? Which plans are most and least profitable?</b></td>
-    <td>Every plan clears the 3x benchmark. <b>Enterprise</b> is the most profitable (334x) and <b>Starter</b> the least (9.4x). This uses a blended $200 CAC, so treat Enterprise's ratio as an upper bound.</td>
+    <td>Every plan earns back at least <b>3x</b> what it costs to acquire a customer, so no plan loses money. <b>Starter</b> has the thinnest margin (9.4x). <b>Enterprise</b> looks far higher, but that's because the data uses one average acquisition cost (~$200) for all plans. Enterprise customers cost much more to win, so their real ratio is lower, and we'd need cost data by plan to know it.</td>
     <td><img src="images/chart_clv_cac.png" alt="CLV to CAC ratio by plan"></td>
   </tr>
 </table>
