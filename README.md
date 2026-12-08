@@ -78,15 +78,15 @@ Who leaves, why, and when. A selector switches between plan, billing cycle, indu
 - **40% of churn happens in months 3–12**, after onboarding but before the first renewal.
 
 ### 3. Revenue
-![Revenue](images/dashboard5_revenue.png)
+![Revenue](images/dashboard3_revenue.png)
 New vs churned MRR, month by month. Net new MRR averages **+$6.2K a month**, but it turned sharply negative three times since mid-2024 (Aug 2024, May 2025, Sep 2025), when churn hit about 3x its usual level in a slow sales month. Net new MRR fell from **$105K in 2022 to $30K in 2025**.
 
 ### 4. Unit Economics
-![Unit Economics](images/dashboard3_unit_economics.png)
+![Unit Economics](images/dashboard4_unit_economics.png)
 Customer value is **price × how long they stay**. Enterprise customers pay 14x more per month than Starter ($2,985 vs $216) *and* stay about 4x longer. The median customer is worth **$3.3K**, and 78% are worth less than $15K, so a few large accounts carry most of the value.
 
 ### 5. Risk Assessment
-![Risk Assessment](images/dashboard4_risk_assessment.png)
+![Risk Assessment](images/dashboard5_risk_assessment.png)
 A simple risk score (feature usage + satisfaction) separates churners well: Very High risk customers churned at **75% vs 10%** for Medium risk. Today, **185 active customers ($188K MRR) are at risk**, and **$145K of that sits in just 85 Business and Enterprise accounts**. A simpler rule, *flag anyone below 40% feature usage*, catches 93 customers ($88K MRR). A slider lets you test other thresholds.
 
 ---
