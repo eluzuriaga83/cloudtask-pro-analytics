@@ -43,22 +43,22 @@ I built the full pipeline, from raw CSVs to five Tableau dashboards, to answer t
   <tr>
     <td><b>What's our churn rate, and is it improving?</b></td>
     <td>52% of all customers ever acquired have churned (313 of 600). The monthly rate improved from 20% to 1.4%, but mostly because the customer base is now older and more stable, not because new customers stay longer.</td>
-    <td><img src="https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/chart_churn_trend.png" alt="Monthly churn rate trend"></td>
+    <td><img src="images/chart_churn_trend.png" alt="Monthly churn rate trend"></td>
   </tr>
   <tr>
     <td><b>Which plan churns most? Does billing cycle matter?</b></td>
     <td><b>Starter</b> (71%) churns 3x more than <b>Enterprise</b> (22%). Annual customers churn <b>40% vs 60%</b> for monthly. The gap is statistically significant and holds within Starter, Professional and Business.</td>
-    <td><img src="https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/chart_churn_by_plan.png" alt="Churn rate by plan"></td>
+    <td><img src="images/chart_churn_by_plan.png" alt="Churn rate by plan"></td>
   </tr>
   <tr>
     <td><b>What are the top reasons? Do they differ by plan or company size?</b></td>
     <td><b>Budget Cuts</b> (17%), <b>Price Too High</b> (16%), <b>Company Closed</b> (15%). The reasons don't differ meaningfully by plan or company size.</td>
-    <td><img src="https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/chart_churn_reasons.png" alt="Churn reasons"></td>
+    <td><img src="images/chart_churn_reasons.png" alt="Churn reasons"></td>
   </tr>
   <tr>
     <td><b>What's CLV vs CAC by plan? Which plans are most and least profitable?</b></td>
     <td>Every plan clears the 3x benchmark. <b>Enterprise</b> is the most profitable (334x) and <b>Starter</b> the least (9.4x). This uses a blended $200 CAC, so treat Enterprise's ratio as an upper bound.</td>
-    <td><img src="https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/chart_clv_cac.png" alt="CLV to CAC ratio by plan"></td>
+    <td><img src="images/chart_clv_cac.png" alt="CLV to CAC ratio by plan"></td>
   </tr>
 </table>
 
@@ -67,26 +67,26 @@ I built the full pipeline, from raw CSVs to five Tableau dashboards, to answer t
 ## The dashboards
 
 ### 1. Executive Summary
-![Executive Summary](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard1_executive_summary.png)
+![Executive Summary](images/dashboard1_executive_summary.png)
 MRR is **$293K**, 65% of the $450K target. Revenue is concentrated: **Enterprise is 14% of active customers but 42% of MRR**, while Starter is 22% of customers and only 5%.
 
 ### 2. Churn Analysis
-![Churn Analysis](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard2_churn_analysis.png)
+![Churn Analysis](images/dashboard2_churn_analysis.png)
 Who leaves, why, and when. A selector switches between plan, billing cycle, industry, acquisition channel and company size. Key findings:
 - **Real Estate, Finance and Retail** churn most (58–61%).
 - **Referral customers churn most (61%)** and Direct Sales customers least (39%), which is unexpected and worth a closer look.
 - **40% of churn happens in months 3–12**, after onboarding but before the first renewal.
 
 ### 3. Revenue
-![Revenue](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard5_revenue.png)
+![Revenue](images/dashboard5_revenue.png)
 New vs churned MRR, month by month. Net new MRR averages **+$6.2K a month**, but it turned sharply negative three times since mid-2024 (Aug 2024, May 2025, Sep 2025), when churn hit about 3x its usual level in a slow sales month. Net new MRR fell from **$105K in 2022 to $30K in 2025**.
 
 ### 4. Unit Economics
-![Unit Economics](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard3_unit_economics.png)
+![Unit Economics](images/dashboard3_unit_economics.png)
 Customer value is **price × how long they stay**. Enterprise customers pay 14x more per month than Starter ($2,985 vs $216) *and* stay about 4x longer. The median customer is worth **$3.3K**, and 78% are worth less than $15K, so a few large accounts carry most of the value.
 
 ### 5. Risk Assessment
-![Risk Assessment](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard4_risk_assessment.png)
+![Risk Assessment](images/dashboard4_risk_assessment.png)
 A simple risk score (feature usage + satisfaction) separates churners well: Very High risk customers churned at **75% vs 10%** for Medium risk. Today, **185 active customers ($188K MRR) are at risk**, and **$145K of that sits in just 85 Business and Enterprise accounts**. A simpler rule, *flag anyone below 40% feature usage*, catches 93 customers ($88K MRR). A slider lets you test other thresholds.
 
 ---
@@ -154,14 +154,14 @@ A simple risk score (feature usage + satisfaction) separates churners well: Very
 
 **Data model (ERD):**
 
-![Data model](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/erd_diagram.png)
+![Data model](images/erd_diagram.png)
 
 **Dashboard outputs** (full screenshots):
-[Executive Summary](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard1_executive_summary.png) ·
-[Churn Analysis](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard2_churn_analysis.png) ·
-[Revenue](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard5_revenue.png) ·
-[Unit Economics](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard3_unit_economics.png) ·
-[Risk Assessment](https://raw.githubusercontent.com/eluzuriaga83/cloudtask-pro-analytics/main/images/dashboard4_risk_assessment.png)
+[Executive Summary](images/dashboard1_executive_summary.png) ·
+[Churn Analysis](images/dashboard2_churn_analysis.png) ·
+[Revenue](images/dashboard5_revenue.png) ·
+[Unit Economics](images/dashboard3_unit_economics.png) ·
+[Risk Assessment](images/dashboard4_risk_assessment.png)
 
 ### dbt models
 
