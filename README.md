@@ -6,6 +6,24 @@ CloudTask Pro is a SaaS company that grew from 0 to 600 customers between 2022 a
 
 I built the full pipeline, from raw CSVs to five Tableau dashboards, to answer them.
 
+### About CloudTask Pro
+
+CloudTask Pro is a fictional company from a practice dataset. The data describes a **B2B software subscription**, which fits a cloud task and project management tool like Asana or ClickUp. Everything below comes from the data.
+
+| Plan | Customers | Typical monthly bill |
+|---|---|---|
+| Starter | 217 | $132 |
+| Professional | 173 | $352 |
+| Business | 160 | $880 |
+| Enterprise | 50 | $2,108 |
+
+- **Who buys it:** businesses in 10 industries, led by Education (13%), Manufacturing (11%) and Consulting, Finance, Real Estate, Healthcare and Legal (10% each). Most are small: 55% have 50 employees or fewer, and only 6% have 500+.
+- **Where:** North America (47%), Europe (27%), Asia Pacific (16%) and Latin America (10%).
+- **How they find it:** organic search (26%), referrals (21%), paid ads (19%), partners (17%), direct sales and social media (9% each).
+- **How they pay:** 59% monthly, 41% annual.
+- **Engagement is low:** customers use **41% of the product's features** on average, rate it **4.4 out of 10**, and open about 6.5 support tickets a year. Only **7.5% ever upgraded** their plan.
+- **Today:** 287 active customers paying $293K a month.
+
 **Stack:** Python (data checks) · dbt + BigQuery (modeling and 49 tests) · Tableau Public (dashboards)
 
 ---
@@ -14,9 +32,10 @@ I built the full pipeline, from raw CSVs to five Tableau dashboards, to answer t
 
 **Churn looks like it's improving, but it's quietly eating our growth.**
 
-- **In 2025, churn wiped out 73% of the new MRR we added, up from 11% in 2022.** New revenue has been flat for four years (about $110–130K a year), while lost revenue grew 6x.
-- **The falling churn rate hides it.** Monthly churn is down to 1.4%, but that's because the customer base is older and more stable, not because retention got better. About 4 in 10 new customers still leave within their first year.
-- **We can see who's next.** $188K of MRR (64% of active revenue) is at risk, and $145K of it sits in just 85 Business and Enterprise accounts. Saving 1 in 5 of them would win back about a third of what churn cost us in 2025.
+- The monthly churn rate fell from 20% in early 2022 to **1.4%** in December 2025. On the surface, that's good news.
+- But new revenue has been flat for four years (about $110–130K a year), while lost revenue grew **6x**. In 2025, churn wiped out **73% of the new MRR** we added, up from 11% in 2022.
+- Newer customers aren't staying longer either. About **4 in 10 leave within their first year**, and that hasn't improved across cohorts.
+- The good news: **55% of churn has causes we can act on** (price, support, missing features, competitors), and we can see who is at risk *before* they leave. Right now that's **$188K of MRR, 64% of active revenue**.
 
 <table>
   <tr>
