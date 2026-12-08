@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/elenajones/Documents/GitHub/cloudtask-pro-analytics/venv/bin/python -m pip install pandas)",
+      "Bash(python3 -m venv venv --clear)",
+      "Bash(venv/bin/pip install:*)"
+    ]
+  }
+}
